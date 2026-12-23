@@ -1,5 +1,7 @@
 # 小爱音箱降级 #
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 ## # 前言
 
 ##### 目前程序只适用此版本（见下图）。降级请勿大版本降级，如15 降到12，小米关闭了部分接口，可能导致小爱变砖。
